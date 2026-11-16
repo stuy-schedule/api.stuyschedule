@@ -30,7 +30,7 @@ const WEEKLY_SCHEDULE: Schedule = {
   scheduleType: "week",
   days: [
     {
-      day: "November 9, 2026",
+      day: "November 16, 2026",
       bell: BellType.REGULAR,
       block: Block.A1,
       testing: "Science & CS Testing",
@@ -38,35 +38,35 @@ const WEEKLY_SCHEDULE: Schedule = {
     },
 
     {
-      day: "November 10, 2026",
+      day: "November 17, 2026",
       bell: BellType.REGULAR,
       block: Block.B1,
-      testing: "Math, Music, Art & Technology Testing",
+      testing: "WL, ELA & Health Testing",
       announcement: null,
     },
 
     {
-      day: "November 11, 2026",
-      bell: null,
-      block: null,
-      testing: "",
-      announcement: "Veterans Day",
-    },
-
-    {
-      day: "November 12, 2026",
+      day: "November 18, 2026",
       bell: BellType.REGULAR,
       block: Block.A2,
-      testing: "WL, ELA, Social Studies & Health Testing",
+      testing: "Math, Music & Art Testing",
       announcement: null,
     },
 
     {
-      day: "November 13, 2026",
+      day: "November 19, 2026",
       bell: BellType.REGULAR,
       block: Block.B2,
-      testing: "No Testing",
+      testing: "Social Studies & Technology Testing",
       announcement: null,
+    },
+
+    {
+      day: "November 20, 2026",
+      bell: BellType.PTC,
+      block: Block.A,
+      testing: "No Testing",
+      announcement: "Parent Teacher Conference!",
     },
   ],
 };
