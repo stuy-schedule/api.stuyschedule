@@ -30,43 +30,43 @@ const WEEKLY_SCHEDULE: Schedule = {
   scheduleType: "week",
   days: [
     {
-      day: "November 30, 2026",
+      day: "December 7, 2026",
       bell: BellType.REGULAR,
-      block: Block.A,
-      testing: "No Testing",
+      block: Block.B,
+      testing: "Science Testing",
       announcement: null,
     },
 
     {
-      day: "December 1, 2026",
+      day: "December 8, 2026",
       bell: BellType.REGULAR,
-      block: Block.B1,
+      block: Block.A1,
       testing: "Science & CS Testing",
       announcement: null,
     },
 
     {
-      day: "December 2, 2026",
-      bell: BellType.CONFERENCE,
-      block: Block.A1,
+      day: "December 9, 2026",
+      bell: BellType.REGULAR,
+      block: Block.B1,
       testing: "WL, ELA & Health Testing",
       announcement: null,
     },
 
     {
-      day: "December 3, 2026",
+      day: "December 10, 2026",
       bell: BellType.REGULAR,
-      block: Block.B2,
+      block: Block.A2,
       testing: "Math, Music & Art Testing",
       announcement: null,
     },
 
     {
-      day: "December 4, 2026",
+      day: "December 11, 2026",
       bell: BellType.REGULAR,
-      block: Block.A2,
+      block: Block.B2,
       testing: "Social Studies & Technology Testing",
-      announcement: "End of Marking Period 2!",
+      announcement: null,
     },
   ],
 };
