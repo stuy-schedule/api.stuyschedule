@@ -57,7 +57,7 @@ const WEEKLY_SCHEDULE: Schedule = {
       day: "December 25, 2026",
       bell: null,
       block: null,
-      testing: null",
+      testing: "",
       announcement: null,
     },
 
@@ -65,7 +65,7 @@ const WEEKLY_SCHEDULE: Schedule = {
       day: "December 26, 2026",
       bell: null,
       block: null,
-      testing: null,
+      testing: "",
       announcement: null,
     },
   ],
