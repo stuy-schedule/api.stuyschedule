@@ -47,9 +47,9 @@ const WEEKLY_SCHEDULE: Schedule = {
 
     {
       day: "December 24, 2026",
-      bell: BellType.REGULAR,
-      block: Block.B2,
-      testing: "WL, ELA, SS & Health Testing",
+      bell: null,
+      block: null,
+      testing: "",
       announcement: null,
     },
 
